@@ -25,6 +25,11 @@ Los servicios en la nube de Red Hat® incluyen servicios de plataforma, <hko-voc
 *Acelere su ciencia de datos <hko-vocabulary-word>desarrollando</hko-vocabulary-word>, entrenando y probando modelos AI/ML en un espacio aislado de nube pública.
 * Ayude a los equipos de desarrollo a publicar, descubrir y reutilizar artefactos con un servicio de alta <hko-vocabulary-word>disponibilidad</hko-vocabulary-word> administrado por Red Hat.
  
-
+### Bibliografías
+1. Stupia, P. (2018, January 3). IBM Cloud: construida para el negocio y lista para la inteligencia artificial. ITSitio; ITSitio. https://www.itsitio.com/us/ibm-cloud-construida-para-el-negocio-y-lista-para-la-inteligencia-artificial/
+2. IBM Cloud Docs. (2022). Ibm.com. https://cloud.ibm.com/docs
+3. IBM Cloud. (2022). Ibm.com. https://www.ibm.com/cloud
+4. Red Hat Cloud Services. (2022). Redhat.com. https://www.redhat.com/en/technologies/cloud-computing/openshift/cloud-services
+5. Red Hat Cloud Services. (2022). Redhat.com. https://www.redhat.com/es/red-hat-cloud-services
 
 </hko-acc>
